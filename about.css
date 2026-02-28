@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #7B1E1E;
+  --accent-color: #C9A24D;
+  --light-bg: #FAF7F2;
+  --dark-text: #1A1A1A;
+}
+
+body {
+  font-family: 'Poppins', sans-serif !important;
+  color: var(--dark-text);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* navbar */
+
+.navbar {
+  background-color: var(--primary-color) !important;
+}
+
+.navbar-brand {
+  color: var(--accent-color) !important;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600 !important;
+  font-size: 1.6rem !important;
+}
+
+.nav-link {
+  color: #FAF7F2 !important;
+  font-weight: 500 !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent-color) !important;
+}
+
+.navbar-toggler {
+  border-color: var(--accent-color);
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* hero section */
+.page1 {
+  background-image: url(./images/about.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: bottom;
+}
+
+.page1 nav .breadcrumb li a {
+  color: #fff;
+}
+
+.page1 nav .breadcrumb li a:hover {
+  color: #c9a24d;
+}
+
+/* About section */
+
+ .page2 .image img,
+.goods .ima img {
+  width: 100%;
+  height: auto;
+  max-height: 480px;
+  object-fit: cover;
+}
+
+.page2 .text p {
+  line-height: 30px;
+  text-align: justify;
+}
+
+.page2 .text a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: var(--primary-color);
+}
+
+.page2 .text a:hover {
+  color: var(--accent-color);
+}
+
+/* page3 section */
+
+.page3 h1 {
+  color: var(--primary-color);
+}
+
+.page3 .col h5 {
+  font-size: 1.4rem;
+}
+
+.page3 .col p {
+  line-height: 30px;
+  text-align: justify;
+}
+
+/* gold section */
+.gold {
+  background-image: url(./images/f1.webp);
+  background-repeat: repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  opacity: 0.8;
+}
+
+.goods .col-12 p {
+  line-height: 35px;
+  text-align: justify;
+}
+
+.goods {
+  background-color: var(--light-bg);
+}
+
+.goods h1 {
+  color: var(--primary-color);
+}
+
+
+/* Location */
+
+.our_loco {
+  background-color: var(--light-bg);
+}
+
+.our_loco .accordion-button{
+  background-color: var(--light-bg);
+}
+
+.our_loco .accordion-button:hover {
+  background-color: var(--accent-color);
+  color: #fff;
+}
+
+
+/* footer */
+.footer h5 {
+  color: var(--accent-color);
+}
+
+.footer a:hover {
+  color: #FAF7F2 !important;
+}
+
+
+/* Media query */
+
+@media (max-width: 768px) {
+  .page2 .text p,
+  .goods .txt p,
+  .page3 .col p {
+    font-size: 1rem;
+    line-height: 26px;
+  }
+}

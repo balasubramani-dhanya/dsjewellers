@@ -1,0 +1,315 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #7B1E1E;
+  --accent-color: #C9A24D;
+  --light-bg: #FAF7F2;
+  --dark-text: #1A1A1A;
+}
+
+body {
+  font-family: 'Poppins', sans-serif !important;
+  color: var(--dark-text);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* navbar */
+
+.navbar {
+  background-color: var(--primary-color) !important;
+}
+
+.navbar-brand {
+  color: var(--accent-color) !important;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600 !important;
+  font-size: 1.6rem !important;
+}
+
+.nav-link {
+  color: #FAF7F2 !important;
+  font-weight: 500 !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent-color) !important;
+}
+
+.navbar-toggler {
+  border-color: var(--accent-color);
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* coursel */
+
+.dha {
+  height: 90vh;
+}
+
+.dha_img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* collection */
+
+.our .card-img-top {
+  height: 150px;
+  width: auto;
+}
+
+.card:hover{
+  transform: translateY(-8px);
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+/* bridal sectioin */
+.bridal{
+  background-color: var(--light-bg);
+}
+.bridal .part1{
+  text-align: justify;
+  line-height: 30px;
+}
+.bridal .part1 a {
+  background-color: var(--primary-color);
+}
+.bridal .part1 a:hover{
+  background-color: var(--accent-color);
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+
+.bridecollection .view {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bridecollection .view a {
+  text-decoration: none;
+  color: var(--accent-color);
+  font-size: 1.3rem;
+}
+
+
+.dai .card img{
+  height: 250px;
+}
+
+.bridecollection .card .btn{
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.bridecollection .card .btn:hover{
+  background-color: var(--accent-color);
+}
+.bridecollection .card:hover{
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+}
+
+
+/* service page */
+
+.servi .icon {
+  width: 200px;
+  border-radius: 12px;
+  transition: all 0.4s ease;
+}
+
+.servi .icon:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 0px 9px #eea507;
+}
+
+.servi .fa-solid {
+  font-size: 2rem;
+  padding: 5px;
+  color: var(--accent-color);
+  transition: all 0.4s cubic-bezier(0.39, 0.575, 0.565, 1);
+}
+
+.servi .icon:hover .fa-solid {
+  color: var(--primary-color);
+  transform: rotateY(180deg);
+  font-size: 2.1rem;
+}
+
+/* new arraivals */
+.new .arraivals {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.new .arraivals a {
+  text-decoration: none;
+  color: var(--accent-color);
+  font-size: 1.3rem;
+}
+
+
+.colle .card img{
+  height: 250px;
+}
+.colle .card .btn{
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.colle .card .btn:hover{
+  background-color: var(--accent-color);
+}
+.colle .card:hover{
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+}
+
+/* daily wear section */
+
+.daily {
+  background-color: var(--light-bg);
+}
+
+.daily .part1 a {
+  background-color: var(--primary-color);
+}
+
+.daily .part1 a:hover{
+  background-color: var(--accent-color);
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+
+.dailycollection .view {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dailycollection .view a {
+  text-decoration: none;
+  color: var(--accent-color);
+  font-size: 1.3rem;
+}
+
+
+.dai .card img{
+  height: 250px;
+}
+
+.dailycollection .card .btn{
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.dailycollection .card .btn:hover{
+  background-color: var(--accent-color);
+}
+
+.dailycollection .card:hover{
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+}
+
+/* review page */
+.shots .vid video{
+  height: 500px;
+}
+.reviews {
+  height: auto;
+}
+
+.review-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  transition: all 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 45px rgba(0,0,0,0.1);
+}
+
+
+.stars {
+  color: #d4af37; /* Gold */
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+}
+
+.rating-text {
+  font-weight: 600;
+  color: #333;
+}
+
+.review-text {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.reviewer-name {
+  font-weight: 600;
+  color: #222;
+}
+
+
+.verified-badge {
+  font-size: 0.75rem;
+  background: rgba(40,167,69,0.1);
+  color: #28a745;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* footer */
+.footer h5{
+  color: var(--accent-color);
+}
+.footer a:hover{
+  color:#FAF7F2 !important;
+}
+
+
+/*      ----media query---- */
+
+@media (max-width: 576px){
+  .dha {
+  height: auto;
+}
+
+.dha_img {
+  object-fit: contain;
+}
+
+  .bridecollection .card {
+  width: auto;
+}
+  
+  .dai .card img,
+  .colle .card img{
+  height: 180px;
+}
+
+
+}

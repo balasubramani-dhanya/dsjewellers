@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #7B1E1E;
+  --accent-color: #C9A24D;
+  --light-bg: #FAF7F2;
+  --dark-text: #1A1A1A;
+}
+
+body {
+  font-family: 'Poppins', sans-serif !important;
+  color: var(--dark-text);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* navbar */
+
+.navbar {
+  background-color: var(--primary-color) !important;
+}
+
+.navbar-brand {
+  color: var(--accent-color) !important;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600 !important;
+  font-size: 1.6rem !important;
+}
+
+.nav-link{
+  color: #FAF7F2 !important;
+  font-weight: 500 !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent-color) !important;
+}
+
+.navbar-toggler {
+  border-color: var(--accent-color);
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+
+/* Hero section */
+.bg-img{
+  height: 45vh;
+  position: relative;
+  background-image: url(https://www.tarinika.in/cdn/shop/articles/1800x650_A-01.jpg?v=1705757205);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.bg-img::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+.bg-img .container{
+  position: relative;
+  z-index: 2;
+}
+.hero h1{
+  color: #c9a24d;
+}
+.hero nav .breadcrumb li a{
+  color: #c9a24d;
+}
+.hero nav .breadcrumb li a:hover{
+  color: #fff;
+}
+
+.shopsection{
+  background-color: var(--light-bg);
+}
+
+/* filter section */
+.filter .nav-link{
+  color: var(--dark-text) !important;
+}
+.filter .nav-link:hover{
+  color: var(--primary-color) !important;
+}
+
+
+/* aside section */
+.filter-box.sticky-top {
+  top: 60px;
+  z-index: 0;
+}
+.jewelry-filter .filter-box {
+  margin: 20px 0;
+  background-color: #F3EEE6;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.jewelry-filter h6 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.jewelry-filter .form-check-label {
+  cursor: pointer;
+}
+.btn1{
+  background-color: var(--primary-color);
+  color: #fff;
+}
+.btn1:hover{
+  background-color: var(--accent-color);
+}
+
+/* Product section */
+main{
+  border-left: 1px solid rgba(77, 74, 74, 0.144);
+}
+.product .card img{
+  height: 250px;
+}
+aside{
+  margin-left: -50px;
+}
+aside {
+  background-color: #F3EEE6;
+}
+
+/* pagination */
+.pagination .page-item.active .page-link {
+  background-color: var(--accent-color) !important;
+  border-color: #aaa; 
+  border-radius: 8px;
+  text-align: center;
+}
+
+
+.pagination  .page-link {
+  background-color: #e9ecef !important;
+  color: #1A1A1A;
+  border-color: #aaa; 
+  border-radius: 8px;
+  text-align: center;
+}
+
+
+
+/* footer */
+.footer h5{
+  color: var(--accent-color);
+}
+.footer a:hover{
+  color:#FAF7F2 !important;
+}
+
+/*      ----media query---- */
+
+@media (max-width: 576px){
+  .bg-img{
+  height: 40vh;
+  }
+
+  .product .card img{
+  height: 218px;
+}
+
+
+}

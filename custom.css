@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #7B1E1E;
+  --accent-color: #C9A24D;
+  --light-bg: #FAF7F2;
+  --dark-text: #1A1A1A;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--dark-text);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* navbar */
+
+.navbar {
+  background-color: var(--primary-color) !important;
+}
+
+.navbar-brand {
+  color: var(--accent-color) !important;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  font-size: 1.6rem;
+}
+
+.nav-link {
+  color: #FAF7F2 !important;
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent-color) !important;
+}
+
+.navbar-toggler {
+  border-color: var(--accent-color);
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* hero page */
+.card-title {
+  color: var(--primary-color);
+}
+
+.coustom {
+  background-color: var(--light-bg);
+}
+
+.coustom .im img {
+  height: 500px;
+}
+
+.content .btn-1 {
+  border-radius: 8px;
+  border: none;
+  background-color: var(--primary-color);
+  color: #fff;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1)
+}
+
+.content .btn-2 {
+  border-radius: 8px;
+  border: 1px solid var(--primary-color);
+  background-color: transparent;
+  color: var(--primary-color);
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1)
+}
+
+.content button:hover {
+  border: none;
+  transform: scale(1.1);
+  background-color: var(--accent-color);
+}
+
+/* intro banner */
+.intro {
+  background-image: url(./images/coustomintro.jpg);
+  background-position: bottom;
+  background-size: cover;
+  background-attachment: scroll;
+}
+
+/* Bride section */
+.bride .card {
+  transition: cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.bride .card img {
+  height: 250px;
+  width: min-content;
+}
+
+.bride .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 1px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Daily section */
+.dailywear .card img {
+  height: 200px;
+  width: 200px;
+}
+
+.dailywear .card {
+  transition: cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.dailywear .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 1px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Material section */
+.material {
+  background-color: var(--light-bg);
+}
+
+.accordion-header button:hover {
+  background-color: var(--accent-color);
+}
+
+.accordion-body .hi:hover {
+  color: var(--primary-color);
+}
+
+/* --Personalize section-- */
+.details .card-body i {
+  color: var(--accent-color);
+}
+
+.details .card:hover {
+  transform: translateY(-8px);
+}
+
+/* book section */
+.end .btn{
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+.end .btn:hover {
+  background-color: var(--accent-color);
+  transform: scale(1.1);
+  border: none;
+}
+
+/* footer */
+.footer h5 {
+  color: var(--accent-color);
+}
+
+.footer a:hover {
+  color: #FAF7F2 !important;
+}

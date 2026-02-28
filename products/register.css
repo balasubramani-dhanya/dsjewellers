@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #7B1E1E;
+  --accent-color: #C9A24D;
+  --light-bg: #FAF7F2;
+  --dark-text: #1A1A1A;
+}
+
+body {
+  font-family: 'Poppins', sans-serif !important;
+  color: var(--dark-text);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* navbar */
+
+.navbar {
+  background-color: var(--primary-color) !important;
+}
+
+.navbar-brand {
+  color: var(--accent-color) !important;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600 !important;
+  font-size: 1.6rem !important;
+}
+
+.nav-link {
+  color: #FAF7F2 !important;
+  font-weight: 500 !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent-color) !important;
+}
+
+.navbar-toggler {
+  border-color: var(--accent-color);
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+.pay-details{
+    display: none;
+}
+
+#upi:checked ~ .upi-detail,
+#card:checked ~ .card-detail,
+#wallet:checked ~ .wallet-detail,
+#netbanking:checked ~ .net-detail{
+    display: block;
+}
+
+/* footer */
+.footer h5{
+  color: var(--accent-color);
+}
+.footer a:hover{
+  color:#FAF7F2 !important;
+}
+
+.sucess{
+    background-color: var(--light-bg);
+}
+
+
+.sucess img{
+    height: 90vh;
+    object-fit: contain;
+}
